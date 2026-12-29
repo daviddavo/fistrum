@@ -4,7 +4,7 @@
 
 150 paragraphs of Lorem fistrum dummy text for LaTeX.
 
-Based on [www.chiquitoipsum.com](https://www.chiquitoipsum.com/)
+Based on [Chiquito Ipsum](https://erseco.github.io/chiquitoipsum/), originally published at `www.chiquitoipsum.com`.
 
 ## Install
 
